@@ -1,0 +1,48 @@
+:root{--fond:#14110f;--carte:#211c18;--texte:#f5efe6;--gris:#bdb2a6;--orange:#f26b1d;--vert:#7dffa1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--texte);font:17px/1.65 Barlow,Arial,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.15}
+a{color:var(--orange)}
+.sidebar{position:fixed;inset:0 auto 0 0;width:270px;overflow-y:auto;padding:24px;background:var(--carte);border-right:4px solid var(--orange)}
+.numero{font:3rem Anton,Impact,sans-serif;color:var(--orange)}
+.photo{position:relative;width:120px;height:120px;margin:4px 0 14px;border:3px solid var(--orange);border-radius:50%;overflow:hidden;display:grid;place-items:center;font-size:3rem}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sidebar h1{font-size:1.6rem}
+.role,.quart,.terminal{font-family:'Share Tech Mono',monospace;color:var(--orange)}
+.infos{list-style:none;margin:14px 0;color:var(--gris);font-size:.9rem}
+nav a{display:block;padding:5px 0;color:var(--texte);text-decoration:none;text-transform:uppercase;font-weight:600}
+nav a:hover{color:var(--orange)}
+.liens{display:flex;gap:12px;margin-top:16px;font-size:.9rem}
+main{margin-left:270px}
+section{padding:64px 6%;border-bottom:1px solid #3a312a}
+section h2{font-size:2.3rem;margin-bottom:14px}
+.score{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.score div{flex:1;min-width:110px;background:#000;border:2px solid #3a312a;border-radius:8px;text-align:center;padding:10px;font-family:'Share Tech Mono',monospace}
+.score small{display:block;color:var(--gris)}
+.score b{font-size:1.8rem;color:var(--orange)}
+.score .chrono b{color:var(--vert)}
+.score i{font-size:.9rem;font-style:normal}
+.intro{display:flex;flex-wrap:wrap;gap:32px;align-items:center}
+.intro>div{flex:1 1 320px}
+.intro h2{font-size:2.6rem}
+.curseur{animation:clignote 1s steps(1) infinite}
+@keyframes clignote{50%{opacity:0}}
+.bouton{display:inline-block;margin:20px 8px 0 0;padding:11px 22px;background:var(--orange);color:var(--fond);border:2px solid var(--orange);border-radius:6px;font-weight:600;text-decoration:none}
+.bouton.secondaire{background:transparent;color:var(--orange)}
+.plan{flex:1 1 260px;max-width:420px;width:100%}
+.lignes *{fill:none;stroke:#8a5a35;stroke-width:2}
+.passe{fill:none;stroke:var(--vert);stroke-width:2;stroke-dasharray:6 6}
+.joueurs circle{fill:var(--carte);stroke:var(--orange);stroke-width:3}
+.joueurs text{fill:var(--texte);font:13px 'Share Tech Mono',monospace;text-anchor:middle;dominant-baseline:central}
+.ballon{fill:var(--orange)}
+.tableau{overflow-x:auto;margin-top:18px}
+table{width:100%;border-collapse:collapse;background:var(--carte)}
+th,td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #3a312a}
+th{background:var(--orange);color:var(--fond)}
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:18px}
+.cartes article{background:var(--carte);border-top:4px solid var(--orange);border-radius:8px;padding:20px}
+.cartes span{font-size:2rem}
+footer{padding:24px 6%;color:var(--gris);text-align:center}
+@media(max-width:760px){.sidebar{position:static;width:auto;border-right:0;border-bottom:4px solid var(--orange)}main{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.curseur{animation:none}.ballon{display:none}}
